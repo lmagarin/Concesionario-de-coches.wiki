@@ -1,6 +1,6 @@
 # Concesionario de coches
 
-Pretendemos modelar modelar un concesionario de coches en Java. Nos limitaremos a las
+Pretendemos modelar un concesionario de coches en Java. Nos limitaremos a las
 siguientes opciones: 
 * Añadir un coche (se pedirá matricula, color y modelo),
 * Eliminar un coche (por matrícula),
