@@ -16,4 +16,4 @@ Toledo (marca Seat), Ibiza (marca Seat), Serie 1 (marca BMW), Serie 2 (marca
 BMW), Serie 3 (marca BMW) y Serie 5 (marca BMW). 
 
 El formato de las matrículas será el nuevo: combinación de cuatro números (de 0000 a 9999) y tres letras, comenzando por BBB y terminando por ZZZ, excluyendo vocales, la LL, la Ñ y la Q.
-Se limitarán los colores a tres: plata, rojo y azul. 
+
